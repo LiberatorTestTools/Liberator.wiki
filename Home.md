@@ -12,7 +12,7 @@ Our MD here at Totally Ratted Developments has made a career of creating and rev
 
 1. Few of us have a real handle on the number of options available to Selenium when running the individual drivers. The vast majority of automation frameworks only utilise these options when they are solutions to particular problems.
 
-    RatDriver exposes the settings for each of the drivers so far included in a single config file, which is easily editable to suit the circumstances.So far, the browser drivers controlled by RatDriver are Chrome, Firefox, Edge, PhantomJS, Internet Explorer and Opera. Both Appium and HTMLUnit are intended additions for the v1.0 release. The default settings have been extensively tested against each release, so one can always be assured of a fallback point if one chooses to fine tune any settings.
+    RatDriver exposes the settings for each of the drivers so far included in a single config file, which is easily editable to suit the circumstances.So far, the browser drivers controlled by RatDriver are Chrome, Firefox, Edge, Internet Explorer and Opera. Both Appium and HTMLUnit are intended additions for the v1.0 release. The default settings have been extensively tested against each release, so one can always be assured of a fallback point if one chooses to fine tune any settings.
 
 2. The code race issue that every automator runs into on a daily basis is perhaps on of the most frustrating part of using Selenium. Most test web servers run very much slower than the Selenium WebDriver and test departments have to find ways of slowing down bits of their Selenium code.
 
